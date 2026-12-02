@@ -1,0 +1,37 @@
+flowchart LR
+    START([Entry]) --> A1["Setup: logging on, set contactFlowPath and queueName"]
+    A1 --> L1[["Lambda: get extension module ARN, save in flow attribute"]]
+    L1 --> L2[["Lambda: get prompter content by routingType"]]
+    L2 --> D1{"status = found ?"}
+    D1 -- "yes" --> W1["Play welcome message, set prompterMessage"]
+    W1 --> D2{"prompterType = extention ?"}
+    D2 -- "yes" --> M1[["Invoke extension lookup module"]]
+    D2 -- "no" --> I1["Get input: DTMF, 1 digit"]
+    I1 --> D3{"options contains input ?"}
+    D3 -- "yes" --> R2["Result = digit"]
+    D3 -- "no" --> R3["Result = Default"]
+    M1 --> R1["Result = module output"]
+    R1 --> RES
+    R2 --> RES
+    R3 --> RES
+    RES["Resolve from Result: lobName, queueName, flowName, routingType - each only if it exists"]
+    RES --> L3[["Lambda: get flow ARN from flowName"]]
+    L3 --> T1(["Transfer to flow"])
+
+    D1 -- "no" --> ERR
+    L2 -.-> ERR
+    L3 -.-> ERR
+    I1 -.-> ERR
+    ERR["Error: play contactFlowPath, set Result = Error"]
+    ERR -.-> RES
+    ERR -. "lookup fails" .-> END1([End flow])
+    T1 -. "transfer error" .-> END1
+
+    classDef lam fill:#E3F0FB,stroke:#2E75B6;
+    classDef dec fill:#FFF4CC,stroke:#B7950B;
+    classDef err fill:#FDE9E7,stroke:#C0392B;
+    classDef ok fill:#E2F3E5,stroke:#2E7D32;
+    class L1,L2,L3,M1 lam;
+    class D1,D2,D3 dec;
+    class ERR err;
+    class T1,END1,START ok;

@@ -1,0 +1,1445 @@
+{
+  "Version": "2019-10-30",
+  "StartAction": "b71c57dc-932a-4bd6-9bba-3bb4f9a6cf8b",
+  "Metadata": {
+    "entryPointPosition": {
+      "x": -713.6,
+      "y": 44
+    },
+    "ActionMetadata": {
+      "Set Error of Store Invoke module": {
+        "position": {
+          "x": 1547.2,
+          "y": -436
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "7734739d-38e9-4e9b-a178-5a5f9826acc1": {
+        "position": {
+          "x": 1358.4,
+          "y": -668
+        },
+        "parameters": {
+          "FlowModuleId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "set prompterMessage": {
+        "position": {
+          "x": 1029.6,
+          "y": -411.2
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set Error of welcome message": {
+        "position": {
+          "x": 1587.2,
+          "y": 13.6
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Check prompter type": {
+        "position": {
+          "x": 1296,
+          "y": -440
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "69fcb570-62cd-4c7a-a310-1503a3a89ac8",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "extention"
+          }
+        ]
+      },
+      "Set Error of store customer input": {
+        "position": {
+          "x": 1795.2,
+          "y": 182.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set Error of transfer to flow": {
+        "position": {
+          "x": 4092,
+          "y": -64.8
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "b71c57dc-932a-4bd6-9bba-3bb4f9a6cf8b": {
+        "position": {
+          "x": -590.4,
+          "y": 8
+        }
+      },
+      "Set contact attribute-copy-1": {
+        "position": {
+          "x": -365.6,
+          "y": -7.2
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set contact flow path-copy-2": {
+        "position": {
+          "x": 336,
+          "y": 118.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "contactFlowPath": {
+        "position": {
+          "x": -124,
+          "y": 4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Get extentsion loookup module arn": {
+        "position": {
+          "x": 107.2,
+          "y": -49.6
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LambdaFunctionARN": {
+            "useDynamic": true
+          }
+        },
+        "dynamicMetadata": {
+          "path": false
+        },
+        "useDynamic": true
+      },
+      "Store customer input": {
+        "position": {
+          "x": 1584,
+          "y": -197.6
+        },
+        "isFriendlyName": true,
+        "conditionMetadata": [],
+        "countryCodePrefix": "+1"
+      },
+      "Set Error of option": {
+        "position": {
+          "x": 2304,
+          "y": -7.2
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Check Default": {
+        "position": {
+          "x": 1796,
+          "y": -208.8
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "2254bdde-6ed9-4f48-a347-fb4b3cb3e6a9",
+            "operator": {
+              "name": "Contains",
+              "value": "Contains",
+              "shortDisplay": "contains"
+            },
+            "value": "$.StoredCustomerInput"
+          }
+        ]
+      },
+      "Set selected option-copy-2": {
+        "position": {
+          "x": 1562.4,
+          "y": -821.6
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "Attributes": {
+            "Result": {
+              "useDynamic": true
+            }
+          }
+        },
+        "dynamicParams": [
+          "Result"
+        ]
+      },
+      "Set Error of store extension module output": {
+        "position": {
+          "x": 1772.8,
+          "y": -681.6
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set selected option-copy-1": {
+        "position": {
+          "x": 2001.6,
+          "y": -15.2
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set selected option": {
+        "position": {
+          "x": 2010.4,
+          "y": -212
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set Error of Lambda": {
+        "position": {
+          "x": 1117.6,
+          "y": 78.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set contact flow path-copy-2-copy-1": {
+        "position": {
+          "x": 665.6,
+          "y": 122.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "set extension lookup module arn": {
+        "position": {
+          "x": 500.8,
+          "y": -77.6
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "FlowAttributes": {
+            "extensionModuleLookupArn": {
+              "Value": {
+                "useDynamic": true
+              }
+            }
+          }
+        }
+      },
+      "Welcome message": {
+        "position": {
+          "x": 1326.4,
+          "y": -199.2
+        },
+        "isFriendlyName": true
+      },
+      "Set Error of no attribute found": {
+        "position": {
+          "x": 1369.6,
+          "y": 10.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Call getAttributesArn": {
+        "position": {
+          "x": 876.8,
+          "y": -64.8
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LambdaFunctionARN": {
+            "useDynamic": true
+          }
+        },
+        "dynamicMetadata": {
+          "path": false
+        },
+        "useDynamic": true
+      },
+      "Check Welcome message": {
+        "position": {
+          "x": 1100,
+          "y": -142.4
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "9eecf6f0-eb5d-4654-aac2-b47a7b831546",
+            "operator": {
+              "name": "Equals",
+              "value": "Equals",
+              "shortDisplay": "="
+            },
+            "value": "found"
+          }
+        ]
+      },
+      "Check availability Queue": {
+        "position": {
+          "x": 2342.4,
+          "y": -765.6
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "ec0f0b74-5bc6-4216-8dce-356cce39faf1",
+            "operator": {
+              "name": "Exists",
+              "value": "Exists",
+              "shortDisplay": "exists"
+            },
+            "value": null
+          }
+        ]
+      },
+      "Set Attribute lob": {
+        "position": {
+          "x": 2130.4,
+          "y": -642.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set Error of Store LOB": {
+        "position": {
+          "x": 2371.2,
+          "y": -508.8
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set Attribute queue": {
+        "position": {
+          "x": 2556.8,
+          "y": -870.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set Error of Store Queue": {
+        "position": {
+          "x": 2795.2,
+          "y": -720.8
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set Error of flow lambda": {
+        "position": {
+          "x": 3619.2,
+          "y": -44
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "f0882e5f-6842-4c08-b8f3-cdffda5089ed": {
+        "position": {
+          "x": 3929.6,
+          "y": -245.6
+        },
+        "parameters": {
+          "ContactFlowId": {
+            "useDynamic": true
+          }
+        },
+        "useDynamic": true
+      },
+      "Check availability Flow": {
+        "position": {
+          "x": 2797.6,
+          "y": -944
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "daa2a277-5148-42e2-930b-3dc461e53daa",
+            "operator": {
+              "name": "Exists",
+              "value": "Exists",
+              "shortDisplay": "exists"
+            },
+            "value": null
+          }
+        ]
+      },
+      "Set Attribute Flow": {
+        "position": {
+          "x": 3011.2,
+          "y": -1042.4
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set Error of Store Flow": {
+        "position": {
+          "x": 3268.8,
+          "y": -901.6
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set Error of Store routingType": {
+        "position": {
+          "x": 3724,
+          "y": -995.2
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "Set Attribute routingType": {
+        "position": {
+          "x": 3468,
+          "y": -1123.2
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "check routing type": {
+        "position": {
+          "x": 3156,
+          "y": -1242.4
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "3d063fd2-17f6-4405-9d90-c3f28b9bb3ae",
+            "operator": {
+              "name": "Exists",
+              "value": "Exists",
+              "shortDisplay": "exists"
+            },
+            "value": null
+          }
+        ]
+      },
+      "Get Flow arn": {
+        "position": {
+          "x": 3492.8,
+          "y": -301.6
+        },
+        "isFriendlyName": true,
+        "parameters": {
+          "LambdaFunctionARN": {
+            "useDynamic": true
+          }
+        },
+        "dynamicMetadata": {
+          "path": false
+        },
+        "useDynamic": true
+      },
+      "Set flow name for if any error occur": {
+        "position": {
+          "x": 3305.6,
+          "y": -116.8
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      },
+      "check flow before get arn": {
+        "position": {
+          "x": 3104.8,
+          "y": -299.2
+        },
+        "isFriendlyName": true,
+        "conditionMetadata": [
+          {
+            "id": "8463ac7c-6e51-4544-8b5e-267a2c6f8394",
+            "operator": {
+              "name": "Exists",
+              "value": "Exists",
+              "shortDisplay": "exists"
+            },
+            "value": null
+          }
+        ]
+      },
+      "41ba40c9-abb6-4402-896a-a60ea75180da": {
+        "position": {
+          "x": 4262.4,
+          "y": -208.8
+        }
+      },
+      "Check availability LOB": {
+        "position": {
+          "x": 1950.4,
+          "y": -468.8
+        },
+        "isFriendlyName": true,
+        "conditions": [],
+        "conditionMetadata": [
+          {
+            "id": "d4ab0e8c-0f1f-4619-9dc4-5d664d79c444",
+            "operator": {
+              "name": "Exists",
+              "value": "Exists",
+              "shortDisplay": "exists"
+            },
+            "value": null
+          }
+        ]
+      },
+      "Error": {
+        "position": {
+          "x": 1181.6,
+          "y": 492.8
+        },
+        "isFriendlyName": true
+      },
+      "Set selected option Error": {
+        "position": {
+          "x": 1421.6,
+          "y": 492.8
+        },
+        "isFriendlyName": true,
+        "dynamicParams": []
+      }
+    },
+    "Annotations": [],
+    "name": "ta_prompter_flow_poc",
+    "description": "",
+    "type": "contactFlow",
+    "status": "published",
+    "hash": {}
+  },
+  "Actions": [
+    {
+      "Parameters": {
+        "Attributes": {
+          "ContactFlow": "$.Attributes.ContactFlow | error in invoke extension module lookup"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of Store Invoke module",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Set selected option-copy-2",
+        "Errors": [
+          {
+            "NextAction": "Set selected option-copy-2",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowModuleId": "$.FlowAttributes.extensionModuleLookupArn"
+      },
+      "Identifier": "7734739d-38e9-4e9b-a178-5a5f9826acc1",
+      "Type": "InvokeFlowModule",
+      "Transitions": {
+        "NextAction": "Set selected option-copy-2",
+        "Errors": [
+          {
+            "NextAction": "Set selected option-copy-2",
+            "ErrorType": "NoMatchingCondition"
+          },
+          {
+            "NextAction": "Set Error of Store Invoke module",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "prompterMessage": "$.External.prompterMessage"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "set prompterMessage",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Check prompter type",
+        "Errors": [
+          {
+            "NextAction": "Check prompter type",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | error in welcome message"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of welcome message",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Error",
+        "Errors": [
+          {
+            "NextAction": "Error",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.prompterType"
+      },
+      "Identifier": "Check prompter type",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Store customer input",
+        "Conditions": [
+          {
+            "NextAction": "7734739d-38e9-4e9b-a178-5a5f9826acc1",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "extention"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Store customer input",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | error in store customer input."
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of store customer input",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Error",
+        "Errors": [
+          {
+            "NextAction": "Error",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | error in transfer to flow"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of transfer to flow",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "41ba40c9-abb6-4402-896a-a60ea75180da",
+        "Errors": [
+          {
+            "NextAction": "41ba40c9-abb6-4402-896a-a60ea75180da",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowLoggingBehavior": "Enabled"
+      },
+      "Identifier": "b71c57dc-932a-4bd6-9bba-3bb4f9a6cf8b",
+      "Type": "UpdateFlowLoggingBehavior",
+      "Transitions": {
+        "NextAction": "Set contact attribute-copy-1"
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "isOverwrite": "true"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set contact attribute-copy-1",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "contactFlowPath",
+        "Errors": [
+          {
+            "NextAction": "contactFlowPath",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath| error while getting agent extention lookup module arn"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set contact flow path-copy-2",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "set extension lookup module arn",
+        "Errors": [
+          {
+            "NextAction": "set extension lookup module arn",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | ta_prompter_flow_poc",
+          "queueName": "pedefine_queue"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "contactFlowPath",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Get extentsion loookup module arn",
+        "Errors": [
+          {
+            "NextAction": "Error",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "$.Attributes.getAttributesArn",
+        "InvocationTimeLimitSeconds": "5",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "path": "/cache/contact-flow-modules/$.AwsRegion/ta_extension_lookup_module"
+        },
+        "ResponseValidation": {
+          "ResponseType": "JSON"
+        }
+      },
+      "Identifier": "Get extentsion loookup module arn",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "set extension lookup module arn",
+        "Errors": [
+          {
+            "NextAction": "Set contact flow path-copy-2",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "StoreInput": "True",
+        "InputTimeLimitSeconds": "5",
+        "SSML": "$.External.menuOptions",
+        "DTMFConfiguration": {
+          "DisableCancelKey": "False",
+          "InterdigitTimeLimitSeconds": "5"
+        },
+        "InputValidation": {
+          "CustomValidation": {
+            "MaximumLength": "1"
+          }
+        }
+      },
+      "Identifier": "Store customer input",
+      "Type": "GetParticipantInput",
+      "Transitions": {
+        "NextAction": "Check Default",
+        "Errors": [
+          {
+            "NextAction": "Set Error of store customer input",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | error in store option"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of option",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Error",
+        "Errors": [
+          {
+            "NextAction": "Error",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.options"
+      },
+      "Identifier": "Check Default",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Set selected option-copy-1",
+        "Conditions": [
+          {
+            "NextAction": "Set selected option",
+            "Condition": {
+              "Operator": "TextContains",
+              "Operands": [
+                "$.StoredCustomerInput"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Set selected option-copy-1",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "Result": "$.Attributes.ExtensionModuleLookupOutput"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set selected option-copy-2",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Check availability LOB",
+        "Errors": [
+          {
+            "NextAction": "Set Error of store extension module output",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | error in extension lookup module output"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of store extension module output",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Check availability LOB",
+        "Errors": [
+          {
+            "NextAction": "Check availability LOB",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "Result": "Default"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set selected option-copy-1",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Check availability LOB",
+        "Errors": [
+          {
+            "NextAction": "Set Error of option",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "Result": "$.StoredCustomerInput"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set selected option",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Check availability LOB",
+        "Errors": [
+          {
+            "NextAction": "Set Error of option",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | error in get attribute lambda call"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of Lambda",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Error",
+        "Errors": [
+          {
+            "NextAction": "Error",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath| error while set extension lookup module attribute"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set contact flow path-copy-2-copy-1",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Call getAttributesArn",
+        "Errors": [
+          {
+            "NextAction": "Call getAttributesArn",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "FlowAttributes": {
+          "extensionModuleLookupArn": {
+            "Value": "$.External.arn"
+          }
+        }
+      },
+      "Identifier": "set extension lookup module arn",
+      "Type": "UpdateFlowAttributes",
+      "Transitions": {
+        "NextAction": "Call getAttributesArn",
+        "Errors": [
+          {
+            "NextAction": "Set contact flow path-copy-2-copy-1",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "SSML": "$.External.welcomeMessage"
+      },
+      "Identifier": "Welcome message",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "set prompterMessage",
+        "Errors": [
+          {
+            "NextAction": "Set Error of welcome message",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | no attributes found"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of no attribute found",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Error",
+        "Errors": [
+          {
+            "NextAction": "Error",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "$.Attributes.getAttributesArn",
+        "InvocationTimeLimitSeconds": "3",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "path": "/prompter/us-east-1/$.Attributes.routingType"
+        },
+        "ResponseValidation": {
+          "ResponseType": "JSON"
+        }
+      },
+      "Identifier": "Call getAttributesArn",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "Check Welcome message",
+        "Errors": [
+          {
+            "NextAction": "Set Error of Lambda",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.status"
+      },
+      "Identifier": "Check Welcome message",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Set Error of no attribute found",
+        "Conditions": [
+          {
+            "NextAction": "Welcome message",
+            "Condition": {
+              "Operator": "Equals",
+              "Operands": [
+                "found"
+              ]
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Set Error of no attribute found",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.['`$.Attributes.Result`'].queueName"
+      },
+      "Identifier": "Check availability Queue",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Check availability Flow",
+        "Conditions": [
+          {
+            "NextAction": "Set Attribute queue",
+            "Condition": {
+              "Operator": "Exists",
+              "Operands": []
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Check availability Flow",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "lobName": "$.External.['`$.Attributes.Result`'].lobName"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Attribute lob",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Check availability Queue",
+        "Errors": [
+          {
+            "NextAction": "Set Error of Store LOB",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | error in store lob"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of Store LOB",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Check availability Queue",
+        "Errors": [
+          {
+            "NextAction": "Check availability Queue",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "queueName": "$.External.['`$.Attributes.Result`'].queueName"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Attribute queue",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Check availability Flow",
+        "Errors": [
+          {
+            "NextAction": "Set Error of Store Queue",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | error in store queue"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of Store Queue",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Check availability Flow",
+        "Errors": [
+          {
+            "NextAction": "Check availability Flow",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | error in flow of arn lambda"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of flow lambda",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Error",
+        "Errors": [
+          {
+            "NextAction": "Error",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ContactFlowId": "$.External.arn"
+      },
+      "Identifier": "f0882e5f-6842-4c08-b8f3-cdffda5089ed",
+      "Type": "TransferToFlow",
+      "Transitions": {
+        "NextAction": "Set Error of transfer to flow",
+        "Errors": [
+          {
+            "NextAction": "Set Error of transfer to flow",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.['`$.Attributes.Result`'].flowName"
+      },
+      "Identifier": "Check availability Flow",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "check routing type",
+        "Conditions": [
+          {
+            "NextAction": "Set Attribute Flow",
+            "Condition": {
+              "Operator": "Exists",
+              "Operands": []
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "check routing type",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "flowName": "$.External.['`$.Attributes.Result`'].flowName"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Attribute Flow",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "check routing type",
+        "Errors": [
+          {
+            "NextAction": "Set Error of Store Flow",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | error in store flow"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of Store Flow",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "check routing type",
+        "Errors": [
+          {
+            "NextAction": "check routing type",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "contactFlowPath": "$.Attributes.contactFlowPath | error in store routingType"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Error of Store routingType",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "check flow before get arn",
+        "Errors": [
+          {
+            "NextAction": "check flow before get arn",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "routingType": "$.External.['`$.Attributes.Result`'].routingType"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set Attribute routingType",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "check flow before get arn",
+        "Errors": [
+          {
+            "NextAction": "Set Error of Store routingType",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.['`$.Attributes.Result`'].routingType"
+      },
+      "Identifier": "check routing type",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "check flow before get arn",
+        "Conditions": [
+          {
+            "NextAction": "Set Attribute routingType",
+            "Condition": {
+              "Operator": "Exists",
+              "Operands": []
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "check flow before get arn",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "LambdaFunctionARN": "$.Attributes.getAttributesArn",
+        "InvocationTimeLimitSeconds": "3",
+        "InvocationType": "SYNCHRONOUS",
+        "LambdaInvocationAttributes": {
+          "path": "/cache/contact-flows/us-east-1/$.Attributes.flowName"
+        },
+        "ResponseValidation": {
+          "ResponseType": "JSON"
+        }
+      },
+      "Identifier": "Get Flow arn",
+      "Type": "InvokeLambdaFunction",
+      "Transitions": {
+        "NextAction": "f0882e5f-6842-4c08-b8f3-cdffda5089ed",
+        "Errors": [
+          {
+            "NextAction": "Set Error of flow lambda",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "flowName": "ta_idauth_flow"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set flow name for if any error occur",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Get Flow arn",
+        "Errors": [
+          {
+            "NextAction": "Get Flow arn",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.Attributes.flowName"
+      },
+      "Identifier": "check flow before get arn",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Set flow name for if any error occur",
+        "Conditions": [
+          {
+            "NextAction": "Get Flow arn",
+            "Condition": {
+              "Operator": "Exists",
+              "Operands": []
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Set flow name for if any error occur",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {},
+      "Identifier": "41ba40c9-abb6-4402-896a-a60ea75180da",
+      "Type": "EndFlowExecution",
+      "Transitions": {}
+    },
+    {
+      "Parameters": {
+        "ComparisonValue": "$.External.['`$.Attributes.Result`'].lobName"
+      },
+      "Identifier": "Check availability LOB",
+      "Type": "Compare",
+      "Transitions": {
+        "NextAction": "Check availability Queue",
+        "Conditions": [
+          {
+            "NextAction": "Set Attribute lob",
+            "Condition": {
+              "Operator": "Exists",
+              "Operands": []
+            }
+          }
+        ],
+        "Errors": [
+          {
+            "NextAction": "Check availability Queue",
+            "ErrorType": "NoMatchingCondition"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "SkipWhenDTMFBufferEnabled": "false",
+        "Text": "$.Attributes.contactFlowPath"
+      },
+      "Identifier": "Error",
+      "Type": "MessageParticipant",
+      "Transitions": {
+        "NextAction": "Set selected option Error",
+        "Errors": [
+          {
+            "NextAction": "Set selected option Error",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    },
+    {
+      "Parameters": {
+        "Attributes": {
+          "Result": "Error",
+          "flowName": "ta_idauth_flow"
+        },
+        "TargetContact": "Current"
+      },
+      "Identifier": "Set selected option Error",
+      "Type": "UpdateContactAttributes",
+      "Transitions": {
+        "NextAction": "Check availability LOB",
+        "Errors": [
+          {
+            "NextAction": "check flow before get arn",
+            "ErrorType": "NoMatchingError"
+          }
+        ]
+      }
+    }
+  ]
+}
